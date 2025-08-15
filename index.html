@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Capstone Web App</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container header-flex">
+      <h1 class="logo">My Capstone Web App</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About</h2>
+      <p>
+        This is a comprehensive web app demonstrating <strong>performance</strong>, 
+        <strong>responsiveness</strong>, and <strong>compatibility</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section bg-light">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="card-grid">
+        <div class="card">
+          <img src="https://cdn.dribbble.com/userupload/16997757/file/original-6d481cb0624a2e46d3df96914f11827e.jpg?resize=400x0" alt="Project 1" loading="lazy">
+          <div class="card-body">
+            <h3>Project One</h3>
+            <p>Responsive e-commerce site with modern UI.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTALlv6X6C9F8LHnXBZjnqc2y5S3nGvsI8GCJ_rOappYpEJ4BHyEZVHskY&s" alt="Project 2" loading="lazy">
+          <div class="card-body">
+            <h3>Project Two</h3>
+            <p>Blog platform with search functionality.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="status"></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 My Capstone Web App | Built with ❤️</p>
+    </div>
+  </footer>
+</body>
+</html>
